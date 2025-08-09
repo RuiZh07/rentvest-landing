@@ -1,0 +1,40 @@
+.featured-properties {
+    padding: 0 6.25rem;
+
+    h2 {
+        font-size: 2rem;
+        font-weight: 600;
+        margin-bottom: 0.5rem;
+        color: #2c3952;
+    }
+
+    p {
+        font-size: 1rem;
+        color: #666;
+        max-width: 500px;
+        line-height: 1.6;
+        margin-bottom: 2rem;
+
+    }
+
+    .featured-properties-grid {
+        display: grid;
+        grid-auto-flow: column;
+        grid-template-columns: repeat(auto-fit, minmax(320px, max-content));
+        gap: 2rem;
+        overflow-x: auto;
+        scrollbar-width: thin;;
+    }
+
+    @media (max-width: 1024px) {
+        padding: 0 3rem;
+
+        h2 {
+            font-size: 1.7rem;
+        }
+
+        p {
+            font-size: 0.9rem;
+        }
+    }
+}
